@@ -8,6 +8,7 @@ Rules-Requires-Root: no
 
 Package: truenas-binaries
 Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}
 Description: geNASis appliance utilities and legacy OVMF firmware
  Contains open-source NVDIMM and EEPROM utilities and Debian's legacy
  2 MB OVMF firmware for existing virtual-machine configurations.
