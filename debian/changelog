@@ -1,0 +1,6 @@
+truenas-binaries (2026.12.14+genasis1) unstable; urgency=medium
+
+  * Package open-source appliance utilities and Debian's legacy OVMF
+    firmware without third-party adapter firmware or flashing executables.
+
+ -- geNASis maintainers <noreply@github.com>  Mon, 14 Dec 2026 10:00:00 -0500

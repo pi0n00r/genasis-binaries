@@ -1,0 +1,13 @@
+Source: truenas-binaries
+Section: admin
+Priority: optional
+Maintainer: geNASis maintainers <noreply@github.com>
+Build-Depends: debhelper-compat (= 13), make, gcc, libbsd-dev
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: truenas-binaries
+Architecture: amd64
+Description: geNASis appliance utilities and legacy OVMF firmware
+ Contains open-source NVDIMM and EEPROM utilities and Debian's legacy
+ 2 MB OVMF firmware for existing virtual-machine configurations.

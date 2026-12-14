@@ -1,0 +1,10 @@
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/truenas-binaries/
+/debian/truenas-binaries.debhelper.log
+/debian/files
+/src/ixnvdimm
+/src/plx_eeprom
+*.deb
+*.buildinfo
+*.changes
